@@ -146,10 +146,10 @@ locals {
     trimspace(subnet_name) => trimspace(cidr)
   }
 
-  mod_tags = merge(
-    var.base_tags,
-    { manager = "Michael Coulling-Green (NetMod v1.0.0)" }
-  )
+ mod_tags = merge(
+   var.base_tags,
+   {manager = "John Robinson (NetMod v1.0.1)"}
+ )
 
 
 }
