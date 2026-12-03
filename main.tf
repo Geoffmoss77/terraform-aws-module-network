@@ -1,10 +1,10 @@
-resource "terraform_data" "module_version" {
+  resource "terraform_data" "module_version" {
     input = {
         module = "network"
-        version = "1.0.1"
+        version = "1.0.2"
         change = "New manager"
     }
-    }
+  }
 
 resource "aws_vpc" "main" {
   cidr_block           = var.vpc_cidr
